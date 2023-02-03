@@ -106,7 +106,3 @@ or preferably use core JSON configuration and Azure Key Vault.
 ## Add-On Dependencies
 
 This module depends on Celastrina Add-On @celastrina/http.
-
-## Documentation and More
-
-For more information please visit [@celastrina/captcha](https://github.com/celastrina/captcha/wiki) wiki on Github.
